@@ -1,3 +1,5 @@
+<img src=".github/banner.webp" alt="Osteoporosis risk prediction" width="100%">
+
 # Osteoporosis Risk Prediction Using Machine Learning
 
 ## Project Overview
