@@ -15,6 +15,24 @@ This repository contains a comprehensive study on **Osteoporosis Risk Prediction
 - **Logistic Regression** performed with an accuracy of **80.10%**, a precision of **0.83**, a recall of **0.76**, and an F1-score of **0.79**.
 - The research demonstrates that ensemble techniques, particularly Gradient Boosting, significantly improve diagnostic precision for osteoporosis risk while maintaining a balanced recall and F1-score.
 
+## How it works
+
+Six models, the same patients, one fair comparison.
+
+<a href=".github/flow.svg"><picture><source media="(max-width: 600px)" srcset=".github/flow-phone.svg"><img src=".github/flow.svg" width="100%" alt="How Osteoporosis risk works: 1,958 people, then Clean it, then Hold back a fifth, then Train six models, then Compare, then Gradient boosting, then The paper"></picture></a>
+
+<details><summary>The same steps in words, with the files that do them</summary>
+
+1. **1,958 people.** Age, hormones, family, calcium and more. <sub>data</sub> [`osteoporosis.csv`](dataset/osteoporosis.csv)
+2. **Clean it.** Words become numbers, gaps go out. <sub>Notebook</sub> [`Osteoporosis_RISK_PREDICTION.ipynb`](notebook/Osteoporosis_RISK_PREDICTION.ipynb)
+3. **Hold back a fifth.** 80% to learn, 20% to test. <sub>Notebook</sub> [`Osteoporosis_RISK_PREDICTION.ipynb`](notebook/Osteoporosis_RISK_PREDICTION.ipynb)
+4. **Train six models.** From logistic regression to boosting. <sub>Models</sub> [`Osteoporosis_RISK_PREDICTION.ipynb`](notebook/Osteoporosis_RISK_PREDICTION.ipynb)
+5. **Compare.** Accuracy, ROC and precision curves. <sub>check</sub> [`Osteoporosis_RISK_PREDICTION.ipynb`](notebook/Osteoporosis_RISK_PREDICTION.ipynb)
+6. **Gradient boosting.** Best with 90.81% accuracy. <sub>Result</sub> [`Osteoporosis-Risk-Prediction-Paper.pdf`](docs/Osteoporosis-Risk-Prediction-Paper.pdf)
+7. **The paper.** Method and numbers to read. <sub>Paper</sub> [`Osteoporosis-Risk-Prediction-Paper.pdf`](docs/Osteoporosis-Risk-Prediction-Paper.pdf)
+
+</details>
+
 ## Repository Structure
 
 - **/docs**  
