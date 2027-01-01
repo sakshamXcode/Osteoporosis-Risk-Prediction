@@ -15,11 +15,19 @@ This repository contains a comprehensive study on **Osteoporosis Risk Prediction
 - **Logistic Regression** performed with an accuracy of **80.10%**, a precision of **0.83**, a recall of **0.76**, and an F1-score of **0.79**.
 - The research demonstrates that ensemble techniques, particularly Gradient Boosting, significantly improve diagnostic precision for osteoporosis risk while maintaining a balanced recall and F1-score.
 
+## See it at work
+
+<picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset=".github/film-phone-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset=".github/film-still.webp"><source media="(max-width: 600px)" srcset=".github/film-phone.webp"><img src=".github/film.webp" width="100%" alt="Osteoporosis risk. What: A study in one notebook: six models learn from the same 1,958 people and are compared on people they never saw. Why: Weak bones are often found only when one breaks. Age and habits say something earlier. How: 1. Look at the people first. 1,958 people. Each square asks: do these two things go together? 2. Let six models learn from them. This is one of them, a decision tree: every box is a yes or no question. 3. Test them on people they never saw. The higher the line, the better. Purple wins: gradient boosting, 0.92 of 1. 4. Ask what mattered most. Age, by far. Everything else is small next to it."></picture>
+
+## Who it is for
+
+<picture><source media="(max-width: 600px)" srcset=".github/use-phone.svg"><img src=".github/use.svg" width="100%" alt="Who it is for. A student of machine learning who wants to see six models judged by the same rules. Somebody who reads medical studies and wants to look behind the number. A developer who needs a clean example of training and testing."></picture>
+
 ## How it works
 
 Six models, the same patients, one fair comparison.
 
-<a href=".github/flow.svg"><picture><source media="(max-width: 600px)" srcset=".github/flow-phone.svg"><img src=".github/flow.svg" width="100%" alt="How Osteoporosis risk works: 1,958 people, then Clean it, then Hold back a fifth, then Train six models, then Compare, then Gradient boosting, then The paper"></picture></a>
+<picture><source media="(max-width: 600px)" srcset=".github/flow-phone.svg"><img src=".github/flow.svg" width="100%" alt="How Osteoporosis risk works: 1,958 people, then Clean it, then Hold back a fifth, then Train six models, then Compare, then Gradient boosting, then The paper. One example, 1,958 people, one question: 1. 1,958 people: age, hormones, family, calcium and more. 2. “Yes” and “No” become 1 and 0. Gaps go out. 3. 1,566 people to learn from, 392 to be tested on. 4. Six models learn from the same people. 5. All six answer for the 392 they never saw. 6. Gradient boosting is best: 0.92 of 1 on the ROC curve. 7. What mattered most was age. The paper explains why."></picture>
 
 <details><summary>The same steps in words, with the files that do them</summary>
 
